@@ -31,3 +31,9 @@ after that I started up with added the circuit for 3.3V . I am using LP2985-3.3 
 So I started making the schematic for all of the RP2040 components . So Fisrt I added the Flahs momory ( W25Q16JVUXIQ TR) and made it's circuit and labeled it then I added the srystal ossilator and made it's required circuit as well then I added the Rp2040 Chip and added all the important labels and labeled all of it's connections of pins (GPIO/ADC) few of them may be removed afterwards as per the connector pin configuration . I added decouping capacitors as well and I connected a LED to GPIO 18 and one to Power output of 5V . <br><img width="722" height="602" alt="image" src="https://github.com/user-attachments/assets/64e846b7-afbe-4887-afee-22d863788684" />
 <br>
 
+## 16th Decemnber :- 1.25 hours
+### Added all the Connectors 
+
+So now I added all the connector in same configuration as in Arduino UNO and then I added labels onto it <br> <img width="705" height="537" alt="Screenshot 2026-12-26 013148" src="https://github.com/user-attachments/assets/e740fdd1-1366-4755-9cf2-d0a97e44f8d7" />
+<br> then I updated the connector onto the RP2040 as well and this is the Schematics final Look <br> <img width="977" height="580" alt="image" src="https://github.com/user-attachments/assets/16659cef-4b7d-4cb1-9802-6218be4a9f55" />
+<br>
