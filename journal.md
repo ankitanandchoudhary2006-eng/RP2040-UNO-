@@ -16,7 +16,7 @@ So again I got this datasheet about Arduino Uno https://docs.arduino.cc/resource
 here I did find all the configurations for the UNO board . I went through the dimentions , components , the Connectors and GPIO , Power circuit then I finilized all the RP2040 Board compoents <br><img width="1067" height="640" alt="image" src="https://github.com/user-attachments/assets/bd8f6665-4ec4-40ff-9285-77414280eb82" />
 <br>
 
-## 15th December :- 2.75
+## 15th December :- 2.75 hours
 ###  Making the Schematics for the Board Power
 So I started with the 12V Circuit . So first I added the Jack symbol and added a direction diode to it for reverse polatiry protection after that I added a dropdown voltage regulator circuit using  NCP1117-5.0_SOT223 . Which drops the voltage down to a stable 5V . I added all the  neccessery labels and caps of required rating.
 <br><img width="1157" height="492" alt="Screenshot 2026-12-26 004935" src="https://github.com/user-attachments/assets/60429e63-9e70-4c36-b87a-c418809fadf0" />
@@ -25,3 +25,9 @@ then I added the USB-C input . First I added the USB-C Symbol and then I added a
 <br>
 after that I started up with added the circuit for 3.3V . I am using LP2985-3.3 for that purpose and simentensoly I made the circuit for the dual power amplifier to switch between the power soure (USB-C / 12V jack) and this is how it looks <br> <img width="500" height="723" alt="image" src="https://github.com/user-attachments/assets/f91bb586-4f90-4186-9f9e-cff3700f04f2" />
 <br>
+
+## 15th December :- 3.0 hours 
+### Making the Schematic of all RP2040 components
+So I started making the schematic for all of the RP2040 components . So Fisrt I added the Flahs momory ( W25Q16JVUXIQ TR) and made it's circuit and labeled it then I added the srystal ossilator and made it's required circuit as well then I added the Rp2040 Chip and added all the important labels and labeled all of it's connections of pins (GPIO/ADC) few of them may be removed afterwards as per the connector pin configuration . I added decouping capacitors as well and I connected a LED to GPIO 18 and one to Power output of 5V . <br><img width="722" height="602" alt="image" src="https://github.com/user-attachments/assets/64e846b7-afbe-4887-afee-22d863788684" />
+<br>
+
