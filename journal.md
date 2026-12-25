@@ -31,7 +31,7 @@ after that I started up with added the circuit for 3.3V . I am using LP2985-3.3 
 So I started making the schematic for all of the RP2040 components . So Fisrt I added the Flahs momory ( W25Q16JVUXIQ TR) and made it's circuit and labeled it then I added the srystal ossilator and made it's required circuit as well then I added the Rp2040 Chip and added all the important labels and labeled all of it's connections of pins (GPIO/ADC) few of them may be removed afterwards as per the connector pin configuration . I added decouping capacitors as well and I connected a LED to GPIO 18 and one to Power output of 5V . <br><img width="722" height="602" alt="image" src="https://github.com/user-attachments/assets/64e846b7-afbe-4887-afee-22d863788684" />
 <br>
 
-## 16th Decemnber :- 1.25 hours
+## 16th December :- 1.25 hours
 ### Added all the Connectors 
 
 So now I added all the connector in same configuration as in Arduino UNO and then I added labels onto it <br><img width="951" height="576" alt="image" src="https://github.com/user-attachments/assets/116ebdc0-eb77-4426-bc8f-0d08ddc7e447" />
@@ -40,7 +40,14 @@ So now I added all the connector in same configuration as in Arduino UNO and the
 
 <br>
 
+## 16th December :- 4.0 
+### Making PCB Layout - 1 
 
-
-
+So Fisrt I designed the Boundry of the PCB with exact same dimention as of Arduino UNO <br> <img width="470" height="363" alt="Screenshot 2026-12-26 021846" src="https://github.com/user-attachments/assets/0db02875-f8f3-4fb8-9397-7d0c2443d477" />
+<br> then after that I started placing all the Power related components in a organized order starting with the 12V power jack and the USB-C . I placed them silimar to what it is in the Arduino UNO then I started placing the Caps and 5V voltage regualtor . I had to make multiple changes onto the position of the components while doing So with that I also placed the Connectors <br><img width="897" height="476" alt="Screenshot 2026-12-26 023202" src="https://github.com/user-attachments/assets/1eaea84e-0c35-4e34-a31d-c58442187307" />
+<br> continouing with that I placed filized the 5V regulator circuit then I placed the 3.3V regualtor circuit <br><img width="1166" height="596" alt="Screenshot 2026-12-26 024307" src="https://github.com/user-attachments/assets/404d5aee-3982-4dfb-acd6-9acdaa1b1982" />
+<br>
+and then after that I placed the circuit for the dual power orrating amplifier  as well <br><img width="1207" height="642" alt="Screenshot 2026-12-26 024652" src="https://github.com/user-attachments/assets/31091b97-9793-4562-9923-5ebc24bc2a75" />
+<br>
+I made sure that there is enough space for all the components that and all the components could be easily routed . 
 
