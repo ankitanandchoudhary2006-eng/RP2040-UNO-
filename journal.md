@@ -10,4 +10,11 @@ for 3.3V we will be using :- LP2985-3.3
 <br><img width="600" height="600" alt="ITP_TI_VSSOP-8_DGK_t" src="https://github.com/user-attachments/assets/2038ee38-0cbf-42a0-8563-2f652a342d5b" />
 <br> It's main work is to autometically switch between signal buffereing and source.
 
+## 14th December :- 2.5 hours 
+### Looking out at UNO Design and all the other components for The RP2040 UNO
+So again I got this datasheet about Arduino Uno https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf
+here I did find all the configurations for the UNO board . I went through the dimentions , components , the Connectors and GPIO , Power circuit then I finilized all the RP2040 Board compoents <br><img width="1067" height="640" alt="image" src="https://github.com/user-attachments/assets/bd8f6665-4ec4-40ff-9285-77414280eb82" />
+<br>
 
+##
+### 
