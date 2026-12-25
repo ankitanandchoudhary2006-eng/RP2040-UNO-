@@ -1,4 +1,4 @@
-## 14th Decemnber  :- 2.75 hours
+## 14th Decemnber  :- 3.25 hours
 ### Reserching and finilizing components for RP2040 UNO Power Supply
 So as the Arduino UNO I wished to designe the same in RP2040 Chip with same features. So I need to add ossilator , flash memory and 3.3V voltage regulator for the Rp2040 chip as these are the most important components but other then that I want to add a 12 V input supply . So I would need to add a 12 V jack and 5V voltage convertor well then it would be converted down to 3.3v with diodes in between the whole connections to prevent back supply. Over to that I went and finilized all the voltage convertor that I would be going to use (and the one which fits our need) then these were my final selection 
 for 5V we are using :- NCP1117-5.0_SOT223
