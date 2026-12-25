@@ -34,9 +34,13 @@ So I started making the schematic for all of the RP2040 components . So Fisrt I 
 ## 16th Decemnber :- 1.25 hours
 ### Added all the Connectors 
 
-So now I added all the connector in same configuration as in Arduino UNO and then I added labels onto it <br> <img width="705" height="537" alt="Screenshot 2026-12-26 013148" src="https://github.com/user-attachments/assets/e740fdd1-1366-4755-9cf2-d0a97e44f8d7" />
-<br> then I updated the connector onto the RP2040 as well and this is the Schematics final Look <br> <img width="977" height="580" alt="image" src="https://github.com/user-attachments/assets/16659cef-4b7d-4cb1-9802-6218be4a9f55" />
+So now I added all the connector in same configuration as in Arduino UNO and then I added labels onto it <br><img width="951" height="576" alt="image" src="https://github.com/user-attachments/assets/116ebdc0-eb77-4426-bc8f-0d08ddc7e447" />
+
+<br> then I updated the connector onto the RP2040 as well and this is the Schematics final Look <br> <img width="1007" height="587" alt="Screenshot 2026-12-26 022914" src="https://github.com/user-attachments/assets/5a1cb951-4a75-4e87-b178-e94bfa95d10b" />
+
 <br>
+
+
 
 
 
