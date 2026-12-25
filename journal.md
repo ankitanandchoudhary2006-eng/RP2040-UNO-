@@ -51,3 +51,11 @@ and then after that I placed the circuit for the dual power orrating amplifier  
 <br>
 I made sure that there is enough space for all the components that and all the components could be easily routed . 
 
+## 17th December :- 2.5
+## Making the PCB layout :- 2 
+So Now I started placing all the RP2040 components starting the with Crystal ossilator circuit and then the flash memory . I placed them well into the SET <br> <img width="927" height="487" alt="Screenshot 2026-12-26 025436" src="https://github.com/user-attachments/assets/5a03b033-7bd1-4600-9e01-e2ed23d5393e" />
+<br>
+after that still there were multiple components yet to be placed . I missed the CC resistors and the data resistors to be placed as well .So I first of all placed them then I moved and placed them . I had to make changes onto the the flash layout as well because of that , then few  decoupling capacitors and LEDS were let to be placed . So I added then ot the layout as well and this is how it looks finally <br> <img width="1013" height="710" alt="Screenshot 2026-12-26 030113" src="https://github.com/user-attachments/assets/da537f06-27cd-46e3-a22f-51858897d04e" />
+<br>  after this I added Text near each Pin connections as well . So that It turns out to be easy to recognize <br> <img width="597" height="437" alt="Screenshot 2026-12-26 030716" src="https://github.com/user-attachments/assets/6cf51fcc-fac2-46f8-9af9-2fe607b9c5b7" />
+<br> <img width="910" height="686" alt="Screenshot 2026-12-26 030729" src="https://github.com/user-attachments/assets/873a076c-cf8f-473d-8e79-80e40a7a6703" />
+<br>
