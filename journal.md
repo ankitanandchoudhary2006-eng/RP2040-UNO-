@@ -1,1 +1,13 @@
+## 14th Decemnber  :- 2.75 hours
+### Reserching and finilizing components for RP2040 UNO Power Supply
+So as the Arduino UNO I wished to designe the same in RP2040 Chip with same features. So I need to add ossilator , flash memory and 3.3V voltage regulator for the Rp2040 chip as these are the most important components but other then that I want to add a 12 V input supply . So I would need to add a 12 V jack and 5V voltage convertor well then it would be converted down to 3.3v with diodes in between the whole connections to prevent back supply. Over to that I went and finilized all the voltage convertor that I would be going to use (and the one which fits our need) then these were my final selection 
+for 5V we are using :- NCP1117-5.0_SOT223
+<br><img width="400" height="400" alt="AU785X" src="https://github.com/user-attachments/assets/4072c0c9-b090-4465-bc88-3c0999add090" />
+<br>
+for 3.3V we will be using :- LP2985-3.3
+<br><img width="709" height="679" alt="2395896-40" src="https://github.com/user-attachments/assets/bcff9c8d-7595-4c4c-b79e-04d155c2e050" />
+<br>then we needed a dual power operating amplifier So for that I considered :- LMV358IDGKR .
+<br><img width="600" height="600" alt="ITP_TI_VSSOP-8_DGK_t" src="https://github.com/user-attachments/assets/2038ee38-0cbf-42a0-8563-2f652a342d5b" />
+<br> It's main work is to autometically switch between signal buffereing and source.
+
 
