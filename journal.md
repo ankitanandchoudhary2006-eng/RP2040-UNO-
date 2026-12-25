@@ -16,5 +16,12 @@ So again I got this datasheet about Arduino Uno https://docs.arduino.cc/resource
 here I did find all the configurations for the UNO board . I went through the dimentions , components , the Connectors and GPIO , Power circuit then I finilized all the RP2040 Board compoents <br><img width="1067" height="640" alt="image" src="https://github.com/user-attachments/assets/bd8f6665-4ec4-40ff-9285-77414280eb82" />
 <br>
 
-##
-### 
+## 15th December :- 2.75
+###  Making the Schematics for the Board Power
+So I started with the 12V Circuit . So first I added the Jack symbol and added a direction diode to it for reverse polatiry protection after that I added a dropdown voltage regulator circuit using  NCP1117-5.0_SOT223 . Which drops the voltage down to a stable 5V . I added all the  neccessery labels and caps of required rating.
+<br><img width="1157" height="492" alt="Screenshot 2026-12-26 004935" src="https://github.com/user-attachments/assets/60429e63-9e70-4c36-b87a-c418809fadf0" />
+<br>
+then I added the USB-C input . First I added the USB-C Symbol and then I added all data,power ,gnd labels and resistors for CC1 and CC2 <br> <img width="505" height="502" alt="image" src="https://github.com/user-attachments/assets/746c6ac7-3f25-4f26-9f12-7f07032225d9" />
+<br>
+after that I started up with added the circuit for 3.3V . I am using LP2985-3.3 for that purpose and simentensoly I made the circuit for the dual power amplifier to switch between the power soure (USB-C / 12V jack) and this is how it looks <br> <img width="500" height="723" alt="image" src="https://github.com/user-attachments/assets/f91bb586-4f90-4186-9f9e-cff3700f04f2" />
+<br>
