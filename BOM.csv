@@ -37,16 +37,14 @@ PPTC101LFBN-RC,2,0.7598,https://jlcpcb.com/partdetail/3886357-PPTC101LFBNRC/C332
 PPTC081LFBN-RC,4,3.9868,https://jlcpcb.com/partdetail/3885445-PPTC081LFBNRC/C3320851
 PPTC061LFBN-RC,2,1.4084,https://jlcpcb.com/partdetail/6001668-PPTC061LFBNRC/C5272871
 Total Cost, Total Cost, TotalCost, Total Cost
-JLCPCB order charge,1,9.75,
-JLCPCB order charge,1,8.27,
-JLCPCB order charge,1,0.0,
-JLCPCB order charge,1,0.0,
-JLCPCB order charge,1,22.89,
-JLCPCB order charge,1,18.75,
-JLCPCB order charge,1,1.76,
-JLCPCB order charge,1,3.61,
-JLCPCB order charge,1,0.2,
-JLCPCB order charge,1,16.54,
-JLCPCB order charge,1,0.5,
-JLCPCB order charge,1,9.5,
+Setup Fee,1,9.75,
+Stencil,1,8.27,
+Components (27 items),1,22.89,
+Feeders Loading,1,18.75,
+SMT Assembly,1,1.76,
+Hand-soldering,1,3.61,
+Manual Assembly,1,0.2,
+PCB assembly fixture,1,16.54,
+Packaging,1,0.5,
+Shipping,1,9.5,
 
