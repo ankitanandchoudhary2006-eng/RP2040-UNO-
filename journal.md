@@ -51,11 +51,30 @@ and then after that I placed the circuit for the dual power orrating amplifier  
 <br>
 I made sure that there is enough space for all the components that and all the components could be easily routed . 
 
-## 17th December :- 2.5
-## Making the PCB layout :- 2 
+## 17th December :- 2.5 hours
+### Making the PCB layout - 2 
 So Now I started placing all the RP2040 components starting the with Crystal ossilator circuit and then the flash memory . I placed them well into the SET <br> <img width="927" height="487" alt="Screenshot 2026-12-26 025436" src="https://github.com/user-attachments/assets/5a03b033-7bd1-4600-9e01-e2ed23d5393e" />
 <br>
 after that still there were multiple components yet to be placed . I missed the CC resistors and the data resistors to be placed as well .So I first of all placed them then I moved and placed them . I had to make changes onto the the flash layout as well because of that , then few  decoupling capacitors and LEDS were let to be placed . So I added then ot the layout as well and this is how it looks finally <br> <img width="1013" height="710" alt="Screenshot 2026-12-26 030113" src="https://github.com/user-attachments/assets/da537f06-27cd-46e3-a22f-51858897d04e" />
 <br>  after this I added Text near each Pin connections as well . So that It turns out to be easy to recognize <br> <img width="597" height="437" alt="Screenshot 2026-12-26 030716" src="https://github.com/user-attachments/assets/6cf51fcc-fac2-46f8-9af9-2fe607b9c5b7" />
 <br> <img width="910" height="686" alt="Screenshot 2026-12-26 030729" src="https://github.com/user-attachments/assets/873a076c-cf8f-473d-8e79-80e40a7a6703" />
 <br>
+
+## 17th Decemnber :-  3.2 hours
+### Routing the PCB -1 
+
+So I started with routing the USB-C and it's data lines <br> <img width="895" height="655" alt="Screenshot 2026-12-26 104947" src="https://github.com/user-attachments/assets/489b4e38-ab9e-4c79-ab09-01015119fbff" /> <br>then after that I went and did routing for the 12 V jack and  5V voltagere regulator <br><img width="895" height="655" alt="Screenshot 2026-12-26 104947" src="https://github.com/user-attachments/assets/5467e572-2ad5-42be-b0b3-513b588a58d8" />
+<br>
+then I routed the 3.3V voltage regulator and and dual amplifier <br> <img width="1365" height="667" alt="Screenshot 2026-12-26 105520" src="https://github.com/user-attachments/assets/c9283256-166a-403b-ac95-f46e20be00ee" />
+<br><img width="1101" height="662" alt="Screenshot 2026-12-26 105831" src="https://github.com/user-attachments/assets/d2b6e8d8-c338-4cc8-a697-001a261b711a" />
+<br>
+
+then I went and routed the components for the RP2040 . I routed the Flash Memory <br> <img width="1042" height="662" alt="Screenshot 2026-12-26 110232" src="https://github.com/user-attachments/assets/b07c2bb7-b936-470b-842c-ea46d7982ca0" />
+<br> then I went and routed the Ossilator for it <br> <img width="653" height="570" alt="Screenshot 2026-12-26 110416" src="https://github.com/user-attachments/assets/dc2a563e-28f3-478b-8f2c-0d5f782a70df" />
+<br>
+
+Then I did more of the internal connections for the RP2040 and few remaning routs for the Power circuits  . I <br> <img width="1396" height="708" alt="Screenshot 2026-12-26 110729" src="https://github.com/user-attachments/assets/32d65aec-3ee9-4a0b-97e5-3f1409cae299" /> <br>I made sure that the routs are clean and simple , I did made few changes onto it and this is how it looks 
+<br><img width="780" height="577" alt="Screenshot 2026-12-26 110846" src="https://github.com/user-attachments/assets/c456473a-85e9-4449-a4e4-4cc9cdeab7df" />
+
+<br> NOW we will rout the Connectors and do the rest of other routing 
+
