@@ -4,3 +4,49 @@ PCBA ,2 PCB  , 82.27 , jlcpcb.com
 JLC shipping ,- , 9.5 , jlcpcb.com
 Total , ,$ 91.77 , jlcpcb.com
 PCBA BreakDown,PCBA BreakDown,PCBA BreakDown,PCBA BreakDown
+
+Comment,Quantity,Total Price (USD),Link
+47u,20,0.582,https://jlcpcb.com/partdetail/HonorElec-RVT1C470M0505/C3337
+100n,20,0.084,https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663
+1u,20,0.174,https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
+1uF,20,0.08,https://jlcpcb.com/partdetail/53938-CL05A105KA5NQNC/C52923
+0.1uF,25,0.06,https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525
+33pF,20,0.032,https://jlcpcb.com/partdetail/1914-0402CG330J500NT/C1562
+CGRB307-G,2,4.3886,https://jlcpcb.com/partdetail/RealtekSemicon-RTL8211E_VBCG/C90735
+LED,20,0.616,https://jlcpcb.com/partdetail/MEIHUA-MHT126WDTC65/C55613450
+YELLOW,20,0.298,https://jlcpcb.com/partdetail/Hubei_KENTOElec-KT0805Y/C2296
+GREEN,20,0.328,https://jlcpcb.com/partdetail/Hubei_KENTOElec-KT0805G/C2297
+USB_C_Receptacle_USB2.0_14P,2,1.1112,https://jlcpcb.com/partdetail/CHINBAN-USBC1_AM041/C50305656
+PJ-102AH,2,2.2286,https://jlcpcb.com/partdetail/Same_SkyCUl-PJ102AH/C3096093
+FDN340P,5,1.2785,https://jlcpcb.com/partdetail/onsemi-FDN340P/C75469
+5.1K,20,0.016,https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905
+27,20,0.024,https://jlcpcb.com/partdetail/25843-0402WGF270JTCE/C25100
+1K,20,0.018,https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
+10K,20,0.018,https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744
+1K,20,0.024,https://jlcpcb.com/partdetail/SAE-1RC0201J0102/C54530604
+10k,15,0.066,https://jlcpcb.com/partdetail/1841-1206W4J0103T5E/C1489
+1k,15,0.0615,https://jlcpcb.com/partdetail/1821-1206W4J0102T5E/C1469
+SW_Push,2,1.7222,https://jlcpcb.com/partdetail/Shenzhen_Haoruijia_Elec-RK1606ASW/C246506
+NCP1117-5.0_SOT223,5,1.183,https://jlcpcb.com/partdetail/onsemi-NCP1117STAT3G/C20546
+LP2985-3.3,5,1.58,https://jlcpcb.com/partdetail/TexasInstruments-LP298550DBVR/C74511
+RP2040,2,2.1698,https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
+W25Q16JVUXIQTR,2,2.9444,https://jlcpcb.com/partdetail/WinbondElec-W25Q16JVUXIQ/C2843335
+LMV358IDGKR,5,1.4235,https://jlcpcb.com/partdetail/TexasInstruments-LMV358IDGKR/C105242
+12MHz,6,0.3756,https://jlcpcb.com/partdetail/C55155400
+PPTC101LFBN-RC,2,0.7598,https://jlcpcb.com/partdetail/3886357-PPTC101LFBNRC/C3321763
+PPTC081LFBN-RC,4,3.9868,https://jlcpcb.com/partdetail/3885445-PPTC081LFBNRC/C3320851
+PPTC061LFBN-RC,2,1.4084,https://jlcpcb.com/partdetail/6001668-PPTC061LFBNRC/C5272871
+Total Cost, Total Cost, TotalCost, Total Cost
+JLCPCB order charge,1,9.75,
+JLCPCB order charge,1,8.27,
+JLCPCB order charge,1,0.0,
+JLCPCB order charge,1,0.0,
+JLCPCB order charge,1,22.89,
+JLCPCB order charge,1,18.75,
+JLCPCB order charge,1,1.76,
+JLCPCB order charge,1,3.61,
+JLCPCB order charge,1,0.2,
+JLCPCB order charge,1,16.54,
+JLCPCB order charge,1,0.5,
+JLCPCB order charge,1,9.5,
+
