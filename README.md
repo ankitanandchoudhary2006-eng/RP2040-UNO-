@@ -11,8 +11,10 @@ So I made a RP2040 based Devboard with same features  as of a Arduino UNO. It ha
 - Same Connector pin configuration as Arduino UNO
 
 ## BOM
-| Name | quantity| price $| link |
-|PCB | 1set(5 PCB)| 4 | jlcpcb.com |
-|PCBA |2 PCB  | 82.27 | jlcpcb.com |
-|JLC shipping |- | 9.5 | jlcpcb.com |
-| Total | |$ 95.77 | jlcpcb.com |
+
+ | Name | quantity| price $| link |
+ |---|---:|---:|---|
+ |PCB | 1set(5 PCB)| 4 | jlcpcb.com |
+ |PCBA |2 PCB  | 82.27 | jlcpcb.com |
+ |JLC shipping |- | 9.5 | jlcpcb.com |
+ | Total | |$ 95.77 | jlcpcb.com |
