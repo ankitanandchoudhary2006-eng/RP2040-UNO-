@@ -21,3 +21,16 @@ So I made a RP2040 based Devboard with same features  as of a Arduino UNO. It ha
 
  ## NOTE 
  **Proper BOM for PCBA is in the BOM.csv**
+
+ ## Schematics
+
+<img width="1137" height="657" alt="image" src="https://github.com/user-attachments/assets/ff0e1253-1766-4285-802b-3d608a912e14" />
+
+ ## PCB
+<img width="797" height="626" alt="Screenshot 2026-12-26 120610" src="https://github.com/user-attachments/assets/f28b80c2-9e4d-4d85-9327-01efba6a0957" />
+
+ 
+ ## 3D LOOK
+<img width="710" height="602" alt="Screenshot 2026-12-26 120806" src="https://github.com/user-attachments/assets/bf2b129f-dda1-42ac-8fda-761bdc61eb3a" />
+<img width="772" height="680" alt="Screenshot 2026-12-26 120817" src="https://github.com/user-attachments/assets/59d4f419-a4cc-432d-a293-d686afd56f9c" />
+<img width="795" height="677" alt="Screenshot 2026-12-26 120825" src="https://github.com/user-attachments/assets/b0afe792-119c-4a18-b347-4e1db66c6b9f" />
