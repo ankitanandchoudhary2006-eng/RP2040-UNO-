@@ -78,7 +78,7 @@ Then I did more of the internal connections for the RP2040 and few remaning rout
 
 <br> NOW we will rout the Connectors and do the rest of other routing 
 
-## 18th December :-  2.25 
+## 18th December :-  2.25 hours
 ## Routing the PCB - 2 (Connector connection and finishing the routing)
 
 So I started with routing the Connecotrs from the Top right <br> <img width="1277" height="712" alt="Screenshot 2026-12-26 112533" src="https://github.com/user-attachments/assets/d1b47724-8d16-4d73-8113-0887a0d37e4e" />
@@ -90,3 +90,19 @@ then I routed the remaining routs . The one for the Reset buttons and others  <b
 <br><img width="1062" height="781" alt="Screenshot 2026-12-26 114539" src="https://github.com/user-attachments/assets/6b3cc5ad-af39-43dc-9ec8-6b99dc696300" />
 <br> and this is the PCB Look <br> <img width="927" height="693" alt="image" src="https://github.com/user-attachments/assets/917f3960-5c60-4278-80bc-d1ac0f0fe894" />
 <br> Looks More like a UNO now.
+
+## 19th Decemnber :- 1.5 hours
+## Adding the Fillzone , Solving all the disconnection and DRC the Board
+So I Fisrt added GND Fillzone to both Side of the PCB , but the top side FillZone was very inconsistent  <br><img width="785" height="610" alt="Screenshot 2026-12-26 115722" src="https://github.com/user-attachments/assets/94289048-b4b4-401d-860d-4c42628906be" /> Also there were multiple disconeection onto the PCB as well <br> <img width="1168" height="652" alt="Screenshot 2026-12-26 120024" src="https://github.com/user-attachments/assets/e6c6015a-884f-4d44-96af-147788ee72f1" />
+<br> <img width="332" height="715" alt="Screenshot 2026-12-26 120239" src="https://github.com/user-attachments/assets/4a084466-1f15-4261-9bed-084d9b0d99bb" />
+<br> So then I started solving the FillZones and the errors and this is how the PCB looked then <br> <img width="598" height="460" alt="Screenshot 2026-12-26 120330" src="https://github.com/user-attachments/assets/b69cf564-d1ee-4609-b357-9f296f831482" />
+<br>  then I DRC the board and still there were few Erros <br><img width="605" height="386" alt="Screenshot 2026-12-26 120413" src="https://github.com/user-attachments/assets/804b3695-0523-42b2-8c65-119031bab750" />
+<br>  <img width="452" height="512" alt="Screenshot 2026-12-26 120554" src="https://github.com/user-attachments/assets/1b0e07eb-4077-4e67-a966-52981d44eca4" />
+<br>
+So I solved them and this is the final look of the PCB 
+
+<br><img width="797" height="626" alt="Screenshot 2026-12-26 120610" src="https://github.com/user-attachments/assets/8fe5fd61-4536-4985-aa32-b9cbd67b2d23" />
+<br><img width="710" height="602" alt="Screenshot 2026-12-26 120806" src="https://github.com/user-attachments/assets/d5af2c21-d8ed-49e2-81cd-f6742fa36a9e" />
+<br><img width="772" height="680" alt="Screenshot 2026-12-26 120817" src="https://github.com/user-attachments/assets/fd6b6359-8091-4892-a445-a0005605c27b" />
+<br><img width="795" height="677" alt="Screenshot 2026-12-26 120825" src="https://github.com/user-attachments/assets/fc3d2094-297b-4128-ab21-4c7fecae9807" />
+<br>
