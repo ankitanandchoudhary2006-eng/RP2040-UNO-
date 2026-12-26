@@ -20,4 +20,4 @@ So I made a RP2040 based Devboard with same features  as of a Arduino UNO. It ha
  | Total | |$ 95.77 | jlcpcb.com |
 
  ## NOTE 
- ** Proper BOM for PCBA is in the BOM.csv**
+ **Proper BOM for PCBA is in the BOM.csv**
