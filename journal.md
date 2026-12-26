@@ -60,8 +60,8 @@ after that still there were multiple components yet to be placed . I missed the 
 <br> <img width="910" height="686" alt="Screenshot 2026-12-26 030729" src="https://github.com/user-attachments/assets/873a076c-cf8f-473d-8e79-80e40a7a6703" />
 <br>
 
-## 17th Decemnber :-  3.2 hours
-### Routing the PCB -1 
+## 17th Decemnber :-  3.5 hours
+### Routing the PCB - 1  
 
 So I started with routing the USB-C and it's data lines <br> <img width="895" height="655" alt="Screenshot 2026-12-26 104947" src="https://github.com/user-attachments/assets/489b4e38-ab9e-4c79-ab09-01015119fbff" /> <br>then after that I went and did routing for the 12 V jack and  5V voltagere regulator <br><img width="895" height="655" alt="Screenshot 2026-12-26 104947" src="https://github.com/user-attachments/assets/5467e572-2ad5-42be-b0b3-513b588a58d8" />
 <br>
@@ -78,3 +78,15 @@ Then I did more of the internal connections for the RP2040 and few remaning rout
 
 <br> NOW we will rout the Connectors and do the rest of other routing 
 
+## 18th December :-  2.25 
+## Routing the PCB - 2 (Connector connection and finishing the routing)
+
+So I started with routing the Connecotrs from the Top right <br> <img width="1277" height="712" alt="Screenshot 2026-12-26 112533" src="https://github.com/user-attachments/assets/d1b47724-8d16-4d73-8113-0887a0d37e4e" />
+<br> then one by one I routed the other all the top connectors , I made sure that the routs are Clean and simple and It is good enough to make a good fillzone <br><img width="1377" height="677" alt="Screenshot 2026-12-26 112924" src="https://github.com/user-attachments/assets/a996bf76-2f0f-476a-a793-9d453081cacb" />
+<br> after that I moved toward the bottom connectors . First I routed the Bottom  Connectors which were connected to the RP2040 . I had to make few changes onto the previous design and again made sure that it has a clean rout  but ya this is how it looks<br><img width="1200" height="602" alt="Screenshot 2026-12-26 113619" src="https://github.com/user-attachments/assets/738dd764-0b1c-4033-a90a-d7ec6fe1c946" />
+<br><img width="832" height="646" alt="Screenshot 2026-12-26 114104" src="https://github.com/user-attachments/assets/c6805389-c20c-4b71-9fe4-f9f22df1f379" />
+<br>
+then I routed the remaining routs . The one for the Reset buttons and others  <br> <img width="901" height="635" alt="Screenshot 2026-12-26 114513" src="https://github.com/user-attachments/assets/7b15d0df-0932-4594-b217-4048dd8e901d" />
+<br><img width="1062" height="781" alt="Screenshot 2026-12-26 114539" src="https://github.com/user-attachments/assets/6b3cc5ad-af39-43dc-9ec8-6b99dc696300" />
+<br> and this is the PCB Look <br> <img width="927" height="693" alt="image" src="https://github.com/user-attachments/assets/917f3960-5c60-4278-80bc-d1ac0f0fe894" />
+<br> Looks More like a UNO now.
