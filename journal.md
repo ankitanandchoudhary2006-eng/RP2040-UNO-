@@ -92,7 +92,7 @@ then I routed the remaining routs . The one for the Reset buttons and others  <b
 <br> Looks More like a UNO now.
 
 ## 19th Decemnber :- 1.5 hours
-## Adding the Fillzone , Solving all the disconnection and DRC the Board
+### Adding the Fillzone , Solving all the disconnection and DRC the Board
 So I Fisrt added GND Fillzone to both Side of the PCB , but the top side FillZone was very inconsistent  <br><img width="785" height="610" alt="Screenshot 2026-12-26 115722" src="https://github.com/user-attachments/assets/94289048-b4b4-401d-860d-4c42628906be" /> Also there were multiple disconeection onto the PCB as well <br> <img width="1168" height="652" alt="Screenshot 2026-12-26 120024" src="https://github.com/user-attachments/assets/e6c6015a-884f-4d44-96af-147788ee72f1" />
 <br> <img width="332" height="715" alt="Screenshot 2026-12-26 120239" src="https://github.com/user-attachments/assets/4a084466-1f15-4261-9bed-084d9b0d99bb" />
 <br> So then I started solving the FillZones and the errors and this is how the PCB looked then <br> <img width="598" height="460" alt="Screenshot 2026-12-26 120330" src="https://github.com/user-attachments/assets/b69cf564-d1ee-4609-b357-9f296f831482" />
@@ -106,3 +106,13 @@ So I solved them and this is the final look of the PCB
 <br><img width="772" height="680" alt="Screenshot 2026-12-26 120817" src="https://github.com/user-attachments/assets/fd6b6359-8091-4892-a445-a0005605c27b" />
 <br><img width="795" height="677" alt="Screenshot 2026-12-26 120825" src="https://github.com/user-attachments/assets/fc3d2094-297b-4128-ab21-4c7fecae9807" />
 <br>
+
+
+## 26th December :- 1.25 hour
+### Uploaded it on github and made the BOM
+So I uploaded everthing on githib and made the BOM and a proper Readme .
+<br> <img width="1312" height="873" alt="image" src="https://github.com/user-attachments/assets/af8f9e20-8ee8-49a2-a573-08aefff14c5e" />
+
+<br>
+
+## Total hours :- 27.75 hour
